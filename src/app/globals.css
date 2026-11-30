@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #132337;
+  --brand-accent: #C6A76E;
+  --brand-ivory: #F8F5ED;
+  --brand-white: #FFFFFF;
+  --brand-text: #333333;
+  --brand-muted: #5B6470;
+  --brand-line: #DED9CF;
+  --brand-gold-dark: #785B27;
+  --brand-soft: #E1E5EB;
+  --brand-dark-line: #435064;
+  --brand-dark-surface: #1C3046;
+}
+@theme inline {
+  --color-primary: var(--brand-primary);
+  --color-accent: var(--brand-accent);
+  --color-ivory: var(--brand-ivory);
+  --color-white: var(--brand-white);
+  --color-ink: var(--brand-text);
+  --color-muted: var(--brand-muted);
+  --color-line: var(--brand-line);
+  --color-gold-dark: var(--brand-gold-dark);
+  --color-soft: var(--brand-soft);
+  --color-dark-line: var(--brand-dark-line);
+  --color-dark-surface: var(--brand-dark-surface);
+  --font-heading: var(--font-playfair);
+  --font-body: var(--font-vietnam);
+}
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+body { background: var(--brand-ivory); color: var(--brand-text); font-family: var(--font-vietnam), sans-serif; }
+::selection { background: var(--brand-accent); color: var(--brand-primary); }
+:focus-visible { outline: 2px solid var(--brand-gold-dark); outline-offset: 4px; }
+.bg-primary :focus-visible { outline-color: var(--brand-accent); }
+summary { cursor:pointer; }
+summary::-webkit-details-marker { display:none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

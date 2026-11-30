@@ -31,8 +31,8 @@ Landing page một trang giới thiệu luật sư cá nhân; khách truy cập 
 - Không thu thập hồ sơ vụ việc hoặc dữ liệu nhạy cảm; không cam kết thắng kiện, không bịa thành tích/đánh giá.
 - Tôn trọng prefers-reduced-motion, không animation cản trở đọc.
 
-## Kỹ thuật đề xuất (chưa chốt)
-Next.js + TypeScript + Tailwind CSS; static export nếu phù hợp, content lưu local typed data, không backend. Có thể triển khai static hosting hoặc Docker/Nginx tùy môi trường. Không thêm thư viện nặng nếu không cần.
+## Kỹ thuật đã chốt
+Next.js App Router + TypeScript + Tailwind CSS v4; static export; nội dung local typed data; không backend/database/CMS. Docker multi-stage + Nginx. Font next/font/google. CSS animation và inline SVG thay cho thư viện UI/animation/icon nặng nếu không cần. Màu semantic tokens ở globals.css. Metadata/robots/sitemap theo domain và trạng thái nội dung; demo noindex, không publish thông tin chưa duyệt.
 
 ## Acceptance criteria
 - Các section bắt buộc có nội dung được duyệt; section tùy chọn thiếu dữ liệu phải ẩn.

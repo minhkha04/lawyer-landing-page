@@ -1,5 +1,10 @@
-import {site} from "@/content/site";
-export function Contact(){
- const links=[{label:"Điện thoại",value:site.phone,href:"tel:"+site.phone.replace(/[^+0-9]/g,"")},{label:"Email",value:site.email,href:"mailto:"+site.email},{label:"Zalo",value:site.zalo?"Trao đổi qua Zalo":"",href:site.zalo}].filter(x=>x.value);
- return <section id="contact" className="bg-primary py-16 text-white md:py-24"><div className="mx-auto grid max-w-7xl gap-10 px-5 md:grid-cols-2 lg:px-12"><div><p className="mb-4 text-xs font-semibold tracking-[.2em] text-accent">LIÊN HỆ</p><h2 className="font-heading text-[30px] leading-tight md:text-[44px]">Bắt đầu bằng một cuộc trao đổi.</h2><p className="mt-5 max-w-md text-sm leading-7 text-soft">Hãy trao đổi về nhu cầu của bạn qua các kênh liên hệ chính thức. Không gửi hồ sơ nhạy cảm trước khi thống nhất phương thức bảo mật.</p></div><div className="border border-dark-line p-6 md:p-9">{links.length?links.map(x=><a key={x.label} href={x.href} className="block border-b border-dark-line py-4 text-white hover:text-accent"><span className="block text-xs text-accent">{x.label}</span><span className="mt-2 block break-all">{x.value} ↗</span></a>):<p className="leading-7 text-soft">Thông tin liên hệ chính thức đang được cập nhật. Đây là bản xem trước, chưa tiếp nhận yêu cầu tư vấn.</p>}{site.address&&<p className="mt-5 text-soft">{site.address}</p>}{site.hours&&<p className="mt-3 text-soft">{site.hours}</p>}</div></div></section>;
+import { site } from "@/content/site";
+
+export function ContactDetails() {
+  const links = [
+    { label: "Điện thoại", value: site.phone, href: `tel:${site.phone.replace(/[^+0-9]/g, "")}` },
+    { label: "Email", value: site.email, href: `mailto:${site.email}` },
+    { label: "Zalo", value: site.zalo ? "Trao đổi qua Zalo" : "", href: site.zalo },
+  ].filter(item => item.value);
+  return <div className="contact-details">{links.length ? links.map(item => <a key={item.label} href={item.href} className="contact-row"><span>{item.label}</span><strong>{item.value}</strong></a>) : <div className="contact-empty"><h2>Kênh liên hệ đang được cập nhật</h2><p>Đây là bản xem trước. Chúng tôi chưa tiếp nhận yêu cầu tư vấn qua website này.</p></div>}{site.address && <p className="contact-extra"><strong>Văn phòng</strong>{site.address}</p>}{site.hours && <p className="contact-extra"><strong>Giờ làm việc</strong>{site.hours}</p>}</div>;
 }

@@ -1,16 +1,12 @@
-# Wireframe
-| Section | Desktop | Mobile |
+# Wireframe hiện tại
+
+| Route | Desktop | Mobile |
 |---|---|---|
-| Header | Logo chữ, menu, CTA | Logo + menu details |
-| Hero | Navy, headline trái, chân dung phải | Text trước, chân dung sau |
-| Trust | Dải chứng thực nếu có | Wrap |
-| About | Editorial heading và nội dung | Một cột |
-| Practice | Grid 3 cột, số thứ tự | Một cột |
-| Services/Values | Hai cột | Stack |
-| Career/Cases/Credentials | Chỉ hiển thị nếu có nội dung thật | Stack |
-| Process | Navy, 4 bước | Stack |
-| Testimonials/Insights | Chỉ hiển thị nếu có nội dung thật | Stack |
-| FAQ | Accordion HTML details | Một cột |
-| Contact | CTA và kênh liên hệ | Stack |
-| Footer | Brand, điều hướng, disclaimer | Stack |
-Không form khi chưa có backend. CTA demo cuộn tới liên hệ; link thật chỉ hiện khi cấu hình.
+| Mọi trang | Header sticky với điều hướng và CTA, footer pháp lý | Menu mở bằng nút, liên kết rõ ràng |
+| `/` | Hero ảnh kiến trúc, giới thiệu, ảnh thư viện, danh mục lĩnh vực, quy trình, CTA | Các phần xếp dọc, CTA chạm được |
+| `/gioi-thieu/` | Hero chữ, ảnh và nguyên tắc làm việc | Một cột |
+| `/linh-vuc/` | Danh mục dạng hàng, dịch vụ dạng lưới | Một cột |
+| `/quy-trinh/` | Các bước và FAQ | Một cột, FAQ native details |
+| `/lien-he/` | Thông tin liên hệ hoặc trạng thái chờ cập nhật | Một cột |
+
+Không hiển thị form khi chưa có backend. Link gọi điện/email/Zalo chỉ hiện khi được cấu hình với dữ liệu thật. Nội dung demo luôn có nhãn và `noindex`.

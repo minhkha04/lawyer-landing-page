@@ -1,10 +1,11 @@
 # Checklist nội dung khách hàng
 
-## Danh tính
-- [ ] Họ tên, chức danh, đoàn luật sư, tổ chức hành nghề
-- [ ] Tiểu sử, học vấn, quá trình công tác, triết lý hành nghề
+## Danh tính công ty
+- [ ] Tên pháp lý, logo, tên thương mại, thông tin tổ chức hành nghề
+- [ ] Luật sư/nhân sự được phép giới thiệu: họ tên, chức danh, đoàn luật sư, tiểu sử và ảnh thật
+- [ ] Cách tiếp cận, nguyên tắc làm việc và thông điệp công ty đã duyệt
 - [ ] Slogan và mô tả hero 30–50 từ
-- [ ] Logo, chân dung chính diện/toàn thân, ảnh làm việc có quyền sử dụng
+- [ ] Ảnh văn phòng, đội ngũ hoặc ảnh làm việc có quyền sử dụng
 
 ## Chuyên môn và uy tín
 - [ ] 3–6 lĩnh vực thế mạnh và mô tả ngắn
